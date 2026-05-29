@@ -1,0 +1,6 @@
+com\example\studentmanagementsystem\model\YearLevel$1.class
+com\example\studentmanagementsystem\database\DBConnection.class
+com\example\studentmanagementsystem\model\YearLevel.class
+com\example\studentmanagementsystem\model\Student.class
+com\example\studentmanagementsystem\MainApp.class
+com\example\studentmanagementsystem\controller\Controller.class
